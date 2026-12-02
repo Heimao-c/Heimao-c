@@ -60,7 +60,7 @@ I’m an undergraduate in the **AIM College at Southern University of Science an
 
 ### 🚀 Featured Engineering Projects
 
-* **[cc-indicator](https://github.com/Heimao-c/cc-indicator)**: A cross-platform desktop tray tool for monitoring and organizing **Codex CLI** and **Claude Code** sessions.
+* **[AgentTray](https://github.com/Heimao-c/agent-tray)**: A cross-platform desktop tray tool for monitoring and organizing **Codex CLI** and **Claude Code** sessions.
     * *Highlight*: Integrates local session detection, hooks, SSH session discovery, native desktop interfaces, and multi-platform release packaging while keeping session data on the local machine.
 * **[gen3_lite_hand_follow](https://github.com/Heimao-c/gen3_lite_hand_follow)**: ROS Noetic / Python3 project for **Kinova Gen3 Lite** with **RealSense D435** eye-in-hand hand following. 
     * *Highlight*: Built a full pipeline from MediaPipe hand detection → aligned depth 3D reconstruction → One Euro filtering → visual servoing with velocity commands to the manipulator. Includes gesture-based gripper control.
